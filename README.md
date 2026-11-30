@@ -1,135 +1,236 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:164E63,100:0891B2&height=200&section=header&text=Raman%20Deep%20Shiva%20Murthy&fontSize=35&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20Research%20%7C%20Machine%20Learning%20Systems&descAlignY=60&descSize=17" width="100%"/>
+<img src="./assets/research-banner.svg" width="100%" alt="AI Research Portfolio"/>
 
-### Exploring how machines learn, reason, represent and generalize.
+<br/>
 
-M.S. Computer Science · Boston University · Boston, MA
+<a href="https://github.com/Raman18crypto">GitHub</a>
+&nbsp; ◆ &nbsp;
+<a href="https://www.linkedin.com/in/raman-deep-s">LinkedIn</a>
+&nbsp; ◆ &nbsp;
+<a href="https://orcid.org/0009-0002-0531-1302">ORCID</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/raman-deep-s)
-[![ORCID](https://img.shields.io/badge/ORCID-Research-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0002-0531-1302)
-[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Raman18crypto)
+<br/>
+
+`ARTIFICIAL INTELLIGENCE` · `SCIENTIFIC DISCOVERY` · `RESEARCH ENGINEERING`
 
 </div>
 
 ---
 
-## 01 / Research Identity
+### 01 ── RESEARCH IDENTITY
 
-I am a graduate computer science student and AI researcher at
-Boston University, working at the intersection of machine
-learning, foundation models, and scientific discovery.
+> How can we build intelligent systems that not only learn,
+> but also reason, generalize, and become more interpretable?
 
-My research interests center on understanding how intelligent
-systems acquire knowledge, represent information, reason,
-and behave under distribution shifts.
+I am a graduate Computer Science student at **Boston University**,
+working at the intersection of artificial intelligence, deep learning,
+and scientific research.
 
-I am particularly interested in moving beyond benchmark
-performance toward interpretable, reliable, and scientifically
-grounded machine learning systems.
+My work focuses on understanding the internal behavior of foundation
+models, developing reliable machine learning systems, and translating
+theoretical research into reproducible experiments.
+
+I am particularly interested in the relationship between knowledge,
+representation, reasoning, and generalization in intelligent systems.
+
+```yaml
+research_profile:
+  institution: Boston University
+  location: Boston, Massachusetts
+  discipline: Computer Science
+  focus:
+    - Foundation Models
+    - Mechanistic Interpretability
+    - Machine Unlearning
+    - Multimodal Intelligence
+    - Representation Learning
+    - Trustworthy AI
+  approach: Research through experimentation
+```
 
 ---
 
-## 02 / Research Portfolio
+### 02 ── RESEARCH LANDSCAPE
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Machine Unlearning
+<h3>01 / Machine Unlearning</h3>
 
-Investigating targeted knowledge removal in large language
-models while preserving general model capabilities.
+<code>LANGUAGE MODELS · AI SAFETY</code>
 
-**Focus:** CRISP, RMU, ELM, model evaluation and retention.
+<br/><br/>
 
-</td>
-<td width="50%" valign="top">
+Investigating how targeted knowledge can be removed from
+large language models while preserving general capabilities.
 
-### Medical Foundation Models
+**Research components**
 
-Working with multimodal foundation models for mammography
-and medical visual question answering.
+- CRISP, RMU and ELM
+- Forgetting-retention trade-offs
+- Controlled model evaluation
+- Qualitative failure analysis
 
-**Focus:** Vision-language models, inference pipelines
-and model evaluation.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### Mechanistic Interpretability
-
-Exploring sparse autoencoders and feature representations
-within medical foundation models.
-
-**Focus:** Representation learning, feature analysis
-and interpretability.
+<code>PyTorch</code> <code>Transformers</code> <code>LLMs</code>
 
 </td>
 <td width="50%" valign="top">
 
-### Computational Pathology
+<h3>02 / Medical Foundation Models</h3>
 
-Investigating representations extracted from pathology
-foundation models and their relationships.
+<code>MULTIMODAL AI · HEALTHCARE</code>
 
-**Focus:** PRISM2, whole-slide image embeddings and
-canonical correlation analysis.
+<br/><br/>
+
+Exploring vision-language foundation models for
+mammography and medical image understanding.
+
+**Research components**
+
+- Multimodal model inference
+- Medical visual question answering
+- Multi-view image processing
+- Large-scale evaluation pipelines
+
+<code>VLMs</code> <code>PyTorch</code> <code>HPC</code>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### MiniMath — Language Model Reasoning
+<h3>03 / Mechanistic Interpretability</h3>
 
-Exploring mathematical reasoning capabilities in small
-language models through controlled experiments.
+<code>REPRESENTATION · EXPLAINABILITY</code>
 
-**Focus:** Qwen, GSM8K and reasoning evaluation.
+<br/><br/>
+
+Investigating how foundation models encode information
+through learned internal feature representations.
+
+**Research components**
+
+- Sparse autoencoders
+- Matryoshka autoencoders
+- Feature activation analysis
+- Medical model interpretability
+
+<code>SAE</code> <code>Deep Learning</code> <code>NumPy</code>
 
 </td>
 <td width="50%" valign="top">
 
-### Environmental Computer Vision
+<h3>04 / Computational Pathology</h3>
 
-Applying foundation models to environmental image
-understanding and visual feature extraction.
+<code>FOUNDATION MODELS · EMBEDDINGS</code>
 
-**Focus:** GroundingDINO, SAM2 and DINOv2.
+<br/><br/>
+
+Exploring learned representations from computational
+pathology foundation models.
+
+**Research components**
+
+- PRISM2 representations
+- Whole-slide image embeddings
+- Canonical correlation analysis
+- Cross-validated experiments
+
+<code>PRISM2</code> <code>TRIDENT</code> <code>CCA</code>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### Generative Model Reliability
+<h3>05 / MiniMath</h3>
 
-Investigating the reliability of likelihood-based
-out-of-distribution detection.
+<code>REASONING · SMALL LANGUAGE MODELS</code>
 
-**Focus:** VAEs, PixelCNN, likelihood regret and
-density-based evaluation.
+<br/><br/>
 
-[Explore Repository](https://github.com/Raman18crypto/CS-599-G1-BU)
+Studying mathematical reasoning capabilities in small
+language models through controlled benchmarking.
+
+**Research components**
+
+- Qwen language models
+- GSM8K mathematical reasoning
+- Baseline evaluation
+- Small versus large language models
+
+<code>Qwen</code> <code>GSM8K</code> <code>Transformers</code>
 
 </td>
 <td width="50%" valign="top">
 
-### Indic Language Translation
+<h3>06 / Environmental Computer Vision</h3>
 
-Developing machine translation systems to improve
-accessibility across Indian languages.
+<code>VISION · SCIENTIFIC APPLICATIONS</code>
 
-**Focus:** Natural language processing and neural
-machine translation.
+<br/><br/>
 
-[Explore Repository](https://github.com/Raman18crypto/Indic-language-Translator)
+Applying visual foundation models to environmental
+image understanding and feature extraction.
+
+**Research components**
+
+- Open-vocabulary object detection
+- Prompt-based segmentation
+- Visual embedding extraction
+- Environmental image analysis
+
+<code>GroundingDINO</code> <code>SAM2</code> <code>DINOv2</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>07 / Generative Model Reliability</h3>
+
+<code>GENERATIVE AI · ROBUSTNESS</code>
+
+<br/><br/>
+
+Investigating the limitations of likelihood-based
+out-of-distribution detection in generative models.
+
+**Research components**
+
+- Variational autoencoders
+- PixelCNN
+- Likelihood regret
+- Distribution shift analysis
+
+<a href="https://github.com/Raman18crypto/CS-599-G1-BU">
+Explore repository ↗
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>08 / Neural Machine Translation</h3>
+
+<code>NLP · MULTILINGUAL INTELLIGENCE</code>
+
+<br/><br/>
+
+Exploring machine translation systems for Indian
+languages and multilingual accessibility.
+
+**Research components**
+
+- Language processing
+- Neural machine translation
+- Multilingual representations
+- Language model applications
+
+<a href="https://github.com/Raman18crypto/Indic-language-Translator">
+Explore repository ↗
+</a>
 
 </td>
 </tr>
@@ -137,115 +238,144 @@ machine translation.
 
 ---
 
-## 03 / Research Engineering
-
-### Languages & Scientific Computing
-
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python)
-![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge)
-![C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c)
-![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge)
-![NumPy](https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas)
-
-### Machine Learning & Deep Learning
-
-![PyTorch](https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-0D1117?style=for-the-badge&logo=huggingface)
-![ScikitLearn](https://img.shields.io/badge/Scikit--Learn-0D1117?style=for-the-badge&logo=scikitlearn)
-![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv)
-
-### Infrastructure & Experimentation
-
-![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git)
-![CUDA](https://img.shields.io/badge/CUDA-0D1117?style=for-the-badge&logo=nvidia)
-![Conda](https://img.shields.io/badge/Conda-0D1117?style=for-the-badge&logo=anaconda)
-![HPC](https://img.shields.io/badge/High%20Performance%20Computing-0D1117?style=for-the-badge)
-
----
-
-## 04 / Research Methodology
-
-```text
-Research Question
-       |
-       v
-Literature Review
-       |
-       v
-Hypothesis & Implementation
-       |
-       v
-Controlled Experimentation
-       |
-       v
-Quantitative + Qualitative Analysis
-       |
-       v
-Reproducible Scientific Findings
-```
-
-My approach emphasizes:
-
-- Understanding algorithms from first principles.
-- Reproducing and critically evaluating research papers.
-- Designing controlled experiments and meaningful baselines.
-- Investigating failure cases beyond aggregate metrics.
-- Building reproducible research pipelines.
-
----
-
-## 05 / Research Directions
-
-- Multimodal foundation models
-- Mechanistic interpretability
-- Machine unlearning and AI safety
-- Language model reasoning
-- Representation learning
-- Reliable and trustworthy AI
-- Robotics and embodied intelligence — currently exploring
-
----
-
-## 06 / Public Repositories
-
-| Repository | Research Area |
-|:-----------|:--------------|
-| [Beyond Likelihood](https://github.com/Raman18crypto/CS-599-G1-BU) | Generative model reliability |
-| [Indic Language Translator](https://github.com/Raman18crypto/Indic-language-Translator) | Natural language processing |
-| [Research Paper](https://github.com/Raman18crypto/Research_Paper) | Large language models |
-| [Praketa](https://github.com/Raman18crypto/Praketa) | AI agents |
-
-Some ongoing collaborative research projects are not publicly
-available.
-
----
-
-## 07 / Research Activity
+### 03 ── RESEARCH METHODOLOGY
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Raman18crypto&bg_color=0d1117&color=67e8f9&line=0891b2&point=ffffff&area=true&hide_border=true"/>
+```mermaid
+graph TD
+    A["01 · Research Question"] --> B["02 · Literature Review"]
+    B --> C["03 · Hypothesis"]
+    C --> D["04 · Algorithm Implementation"]
+    D --> E["05 · Controlled Experiments"]
+    E --> F["06 · Quantitative Analysis"]
+    E --> G["07 · Qualitative Analysis"]
+    F --> H["08 · Scientific Findings"]
+    G --> H
+    H -. Refinement .-> C
+
+    classDef core fill:#101c30,stroke:#22d3ee,color:#e2e8f0
+    classDef result fill:#10332d,stroke:#34d399,color:#e2e8f0
+    class A,B,C,D,E,F,G core
+    class H result
+```
 
 </div>
 
+My research philosophy emphasizes understanding algorithms
+from first principles, reproducing scientific findings,
+designing controlled experiments, and investigating why
+models succeed or fail beyond aggregate benchmark metrics.
+
 ---
 
-## 08 / Collaboration
+### 04 ── TECHNICAL ARCHITECTURE
+
+| Layer | Technologies |
+|:---|:---|
+| **Programming** | Python · Java · C · SQL |
+| **Deep Learning** | PyTorch · TensorFlow · Neural Networks |
+| **Foundation Models** | Hugging Face · Transformers · Vision-Language Models |
+| **Computer Vision** | OpenCV · GroundingDINO · SAM2 · DINOv2 |
+| **Scientific Computing** | NumPy · Pandas · SciPy · Scikit-learn |
+| **Research Infrastructure** | Linux · HPC · CUDA · Conda · Git |
+| **Experimentation** | Model Evaluation · Statistical Analysis · Reproducibility |
+| **Currently Exploring** | Robotics · Physics Simulation · Embodied Intelligence |
+
+---
+
+### 05 ── FOUNDATION MODEL ECOSYSTEM
+
+```mermaid
+graph LR
+    AI["Artificial Intelligence"] --> L["Language Models"]
+    AI --> V["Vision Models"]
+    AI --> M["Multimodal Models"]
+
+    L --> L1["Gemma"]
+    L --> L2["Llama"]
+    L --> L3["Qwen"]
+
+    V --> V1["DINOv2"]
+    V --> V2["SAM2"]
+    V --> V3["GroundingDINO"]
+
+    M --> M1["Medical VLMs"]
+    M --> M2["PRISM2"]
+
+    classDef root fill:#123047,stroke:#22d3ee,color:#ffffff
+    classDef branch fill:#172438,stroke:#818cf8,color:#ffffff
+    classDef model fill:#142a2a,stroke:#34d399,color:#ffffff
+
+    class AI root
+    class L,V,M branch
+    class L1,L2,L3,V1,V2,V3,M1,M2 model
+```
+
+---
+
+### 06 ── RESEARCH INTERESTS
+
+<table>
+<tr>
+<td width="50%">
+
+**Fundamental Research**
+
+- Deep learning fundamentals
+- Representation learning
+- Mechanistic interpretability
+- Machine unlearning
+- Language model reasoning
+
+</td>
+<td width="50%">
+
+**Applied Research**
+
+- Medical artificial intelligence
+- Multimodal foundation models
+- Scientific machine learning
+- Computer vision
+- Embodied intelligence
+
+</td>
+</tr>
+</table>
+
+---
+
+### 07 ── OPEN SOURCE
+
+| Repository | Domain |
+|:---|:---|
+| [Beyond Likelihood](https://github.com/Raman18crypto/CS-599-G1-BU) | Generative model reliability |
+| [Indic Language Translator](https://github.com/Raman18crypto/Indic-language-Translator) | Natural language processing |
+| [Explore All Repositories](https://github.com/Raman18crypto?tab=repositories) | Research and engineering |
+
+*Some collaborative research projects are not publicly available.*
+
+---
+
+### 08 ── RESEARCH COLLABORATIONS
 
 I am interested in collaborating with researchers and
 engineering teams working on fundamental and applied
 machine learning problems.
 
-**Research collaborations · Research internships ·
-Open-source AI · Doctoral research opportunities**
+Open to research collaborations, research internships,
+open-source contributions, and doctoral research opportunities.
 
 <div align="center">
 
-*Understanding intelligence through experimentation.*
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:0D1117&height=100&section=footer" width="100%"/>
+### QUESTION → EXPERIMENT → UNDERSTANDING
+
+*Understanding intelligence through scientific experimentation.*
+
+`BOSTON UNIVERSITY` · `ARTIFICIAL INTELLIGENCE` · `COMPUTER SCIENCE`
+
+<a href="https://github.com/Raman18crypto">Explore my work ↗</a>
 
 </div>
